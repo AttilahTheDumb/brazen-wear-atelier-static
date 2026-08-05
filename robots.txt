@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://brazenwear.com/sitemap.xml
